@@ -1,0 +1,6 @@
+{
+  "appId": "com.quetdon.app",
+  "appName": "Quet Don Hang",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
